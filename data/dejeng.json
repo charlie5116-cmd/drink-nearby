@@ -4,13 +4,13 @@
     "brand_id": "dejeng",
     "source": "dejeng_official_dom",
     "source_page": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-    "synced_at": "2026-11-14T23:59:17.474Z",
+    "synced_at": "2026-11-22T00:27:39.309Z",
     "district_count": 19,
     "raw_store_count": 211,
     "store_count": 211,
     "geocoded_count": 0,
     "missing_coordinates": 211,
-    "geocoding_updated_at": "2026-11-15T01:50:49.029Z"
+    "geocoding_updated_at": "2026-11-22T02:19:02.031Z"
   },
   "districts": [
     {
@@ -109,7 +109,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-14T23:59:33.745Z"
+      "geocode_last_failed_at": "2026-11-22T00:27:55.672Z"
     },
     {
       "id": "dejeng:北車信陽",
@@ -129,7 +129,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:00:05.234Z"
+      "geocode_last_failed_at": "2026-11-22T00:28:27.370Z"
     },
     {
       "id": "dejeng:台北雙連",
@@ -149,7 +149,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:00:36.985Z"
+      "geocode_last_failed_at": "2026-11-22T00:28:59.315Z"
     },
     {
       "id": "dejeng:台北延三",
@@ -169,7 +169,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:01:08.859Z"
+      "geocode_last_failed_at": "2026-11-22T00:29:31.358Z"
     },
     {
       "id": "dejeng:台北大直",
@@ -189,7 +189,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:01:40.713Z"
+      "geocode_last_failed_at": "2026-11-22T00:30:02.958Z"
     },
     {
       "id": "dejeng:台北松江",
@@ -209,7 +209,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:02:12.175Z"
+      "geocode_last_failed_at": "2026-11-22T00:30:34.991Z"
     },
     {
       "id": "dejeng:新光南西(直營)",
@@ -229,7 +229,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:02:43.791Z"
+      "geocode_last_failed_at": "2026-11-22T00:31:07.335Z"
     },
     {
       "id": "dejeng:台北晴光",
@@ -249,7 +249,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:03:15.484Z"
+      "geocode_last_failed_at": "2026-11-22T00:31:39.137Z"
     },
     {
       "id": "dejeng:台北遼寧",
@@ -269,7 +269,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:03:46.886Z"
+      "geocode_last_failed_at": "2026-11-22T00:32:10.532Z"
     },
     {
       "id": "dejeng:南京三民",
@@ -289,7 +289,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:04:18.371Z"
+      "geocode_last_failed_at": "2026-11-22T00:32:42.568Z"
     },
     {
       "id": "dejeng:台北古亭",
@@ -309,7 +309,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:04:50.041Z"
+      "geocode_last_failed_at": "2026-11-22T00:33:14.234Z"
     },
     {
       "id": "dejeng:台北大安",
@@ -329,7 +329,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:05:21.606Z"
+      "geocode_last_failed_at": "2026-11-22T00:33:45.536Z"
     },
     {
       "id": "dejeng:科技大樓",
@@ -349,7 +349,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:05:53.239Z"
+      "geocode_last_failed_at": "2026-11-22T00:34:17.539Z"
     },
     {
       "id": "dejeng:台北龍山寺",
@@ -369,7 +369,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:06:24.949Z"
+      "geocode_last_failed_at": "2026-11-22T00:34:49.232Z"
     },
     {
       "id": "dejeng:台北西門",
@@ -389,7 +389,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:06:56.797Z"
+      "geocode_last_failed_at": "2026-11-22T00:35:21.348Z"
     },
     {
       "id": "dejeng:台北世貿",
@@ -409,7 +409,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:07:28.541Z"
+      "geocode_last_failed_at": "2026-11-22T00:35:53.125Z"
     },
     {
       "id": "dejeng:新光A8(直營)",
@@ -429,7 +429,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:08:00.047Z"
+      "geocode_last_failed_at": "2026-11-22T00:36:24.781Z"
     },
     {
       "id": "dejeng:台北虎林",
@@ -449,7 +449,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:08:31.696Z"
+      "geocode_last_failed_at": "2026-11-22T00:36:56.110Z"
     },
     {
       "id": "dejeng:台北士林",
@@ -469,7 +469,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:09:03.451Z"
+      "geocode_last_failed_at": "2026-11-22T00:37:28.139Z"
     },
     {
       "id": "dejeng:天母德行",
@@ -489,7 +489,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:09:35.122Z"
+      "geocode_last_failed_at": "2026-11-22T00:37:59.944Z"
     },
     {
       "id": "dejeng:石牌裕民",
@@ -509,7 +509,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:10:06.703Z"
+      "geocode_last_failed_at": "2026-11-22T00:38:31.592Z"
     },
     {
       "id": "dejeng:台北西湖",
@@ -529,7 +529,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:10:38.346Z"
+      "geocode_last_failed_at": "2026-11-22T00:39:03.265Z"
     },
     {
       "id": "dejeng:內湖江南",
@@ -549,7 +549,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:11:09.992Z"
+      "geocode_last_failed_at": "2026-11-22T00:39:34.935Z"
     },
     {
       "id": "dejeng:台北東湖",
@@ -569,7 +569,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:11:41.516Z"
+      "geocode_last_failed_at": "2026-11-22T00:40:06.882Z"
     },
     {
       "id": "dejeng:內湖康寧",
@@ -589,7 +589,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:12:13.520Z"
+      "geocode_last_failed_at": "2026-11-22T00:40:38.169Z"
     },
     {
       "id": "dejeng:台北公館",
@@ -609,7 +609,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:12:45.056Z"
+      "geocode_last_failed_at": "2026-11-22T00:41:09.863Z"
     },
     {
       "id": "dejeng:台北昆陽",
@@ -629,7 +629,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:13:16.626Z"
+      "geocode_last_failed_at": "2026-11-22T00:41:41.531Z"
     },
     {
       "id": "dejeng:台北南港",
@@ -649,7 +649,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:13:48.421Z"
+      "geocode_last_failed_at": "2026-11-22T00:42:13.189Z"
     },
     {
       "id": "dejeng:台北木新",
@@ -669,7 +669,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:14:19.992Z"
+      "geocode_last_failed_at": "2026-11-22T00:42:45.231Z"
     },
     {
       "id": "dejeng:台北政大",
@@ -689,7 +689,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:14:51.618Z"
+      "geocode_last_failed_at": "2026-11-22T00:43:16.937Z"
     },
     {
       "id": "dejeng:台北萬芳",
@@ -709,7 +709,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei",
-      "geocode_last_failed_at": "2026-11-15T00:15:23.301Z"
+      "geocode_last_failed_at": "2026-11-22T00:43:48.994Z"
     },
     {
       "id": "dejeng:基隆廟口",
@@ -729,7 +729,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=keelung",
-      "geocode_last_failed_at": "2026-11-15T00:15:54.960Z"
+      "geocode_last_failed_at": "2026-11-22T00:44:20.617Z"
     },
     {
       "id": "dejeng:基隆海大",
@@ -749,7 +749,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=keelung",
-      "geocode_last_failed_at": "2026-11-15T00:16:26.695Z"
+      "geocode_last_failed_at": "2026-11-22T00:44:52.328Z"
     },
     {
       "id": "dejeng:板橋中山",
@@ -769,7 +769,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:16:58.425Z"
+      "geocode_last_failed_at": "2026-11-22T00:45:24.877Z"
     },
     {
       "id": "dejeng:板橋莒光",
@@ -789,7 +789,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:17:29.999Z"
+      "geocode_last_failed_at": "2026-11-22T00:45:56.700Z"
     },
     {
       "id": "dejeng:板橋新民",
@@ -809,7 +809,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:18:01.750Z"
+      "geocode_last_failed_at": "2026-11-22T00:46:28.761Z"
     },
     {
       "id": "dejeng:汐止中興",
@@ -829,7 +829,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:18:33.286Z"
+      "geocode_last_failed_at": "2026-11-22T00:47:00.846Z"
     },
     {
       "id": "dejeng:汐止忠孝",
@@ -849,7 +849,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:19:05.064Z"
+      "geocode_last_failed_at": "2026-11-22T00:47:32.596Z"
     },
     {
       "id": "dejeng:新店區公所",
@@ -869,7 +869,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:19:36.920Z"
+      "geocode_last_failed_at": "2026-11-22T00:48:04.617Z"
     },
     {
       "id": "dejeng:新店大坪林",
@@ -889,7 +889,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:20:08.625Z"
+      "geocode_last_failed_at": "2026-11-22T00:48:35.904Z"
     },
     {
       "id": "dejeng:永和樂華",
@@ -909,7 +909,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:20:40.146Z"
+      "geocode_last_failed_at": "2026-11-22T00:49:08.034Z"
     },
     {
       "id": "dejeng:永和得和",
@@ -929,7 +929,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:21:11.894Z"
+      "geocode_last_failed_at": "2026-11-22T00:49:39.835Z"
     },
     {
       "id": "dejeng:中和環球",
@@ -949,7 +949,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:21:43.602Z"
+      "geocode_last_failed_at": "2026-11-22T00:50:11.925Z"
     },
     {
       "id": "dejeng:中和員山",
@@ -969,7 +969,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:22:15.309Z"
+      "geocode_last_failed_at": "2026-11-22T00:50:43.705Z"
     },
     {
       "id": "dejeng:中和南勢角",
@@ -989,7 +989,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:22:46.813Z"
+      "geocode_last_failed_at": "2026-11-22T00:51:15.301Z"
     },
     {
       "id": "dejeng:土城中央",
@@ -1009,7 +1009,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:23:18.368Z"
+      "geocode_last_failed_at": "2026-11-22T00:51:46.988Z"
     },
     {
       "id": "dejeng:土城裕民",
@@ -1029,7 +1029,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:23:49.941Z"
+      "geocode_last_failed_at": "2026-11-22T00:52:19.160Z"
     },
     {
       "id": "dejeng:三峽文化",
@@ -1049,7 +1049,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:24:21.621Z"
+      "geocode_last_failed_at": "2026-11-22T00:52:50.997Z"
     },
     {
       "id": "dejeng:樹林中山",
@@ -1069,7 +1069,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:24:53.077Z"
+      "geocode_last_failed_at": "2026-11-22T00:53:23.064Z"
     },
     {
       "id": "dejeng:鶯歌建國",
@@ -1089,7 +1089,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:25:25.393Z"
+      "geocode_last_failed_at": "2026-11-22T00:53:55.134Z"
     },
     {
       "id": "dejeng:三重徐匯",
@@ -1109,7 +1109,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:25:56.957Z"
+      "geocode_last_failed_at": "2026-11-22T00:54:26.831Z"
     },
     {
       "id": "dejeng:三重正義",
@@ -1129,7 +1129,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:26:28.631Z"
+      "geocode_last_failed_at": "2026-11-22T00:54:59.011Z"
     },
     {
       "id": "dejeng:新莊民安",
@@ -1149,7 +1149,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:27:00.435Z"
+      "geocode_last_failed_at": "2026-11-22T00:55:30.803Z"
     },
     {
       "id": "dejeng:新莊輔大",
@@ -1169,7 +1169,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:27:32.166Z"
+      "geocode_last_failed_at": "2026-11-22T00:56:02.500Z"
     },
     {
       "id": "dejeng:新莊新泰",
@@ -1189,7 +1189,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:28:03.847Z"
+      "geocode_last_failed_at": "2026-11-22T00:56:34.093Z"
     },
     {
       "id": "dejeng:泰山明志",
@@ -1209,7 +1209,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:28:35.458Z"
+      "geocode_last_failed_at": "2026-11-22T00:57:06.142Z"
     },
     {
       "id": "dejeng:林口三井",
@@ -1229,7 +1229,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:29:06.964Z"
+      "geocode_last_failed_at": "2026-11-22T00:57:37.362Z"
     },
     {
       "id": "dejeng:林口文化",
@@ -1249,7 +1249,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:29:38.701Z"
+      "geocode_last_failed_at": "2026-11-22T00:58:09.019Z"
     },
     {
       "id": "dejeng:蘆洲光華",
@@ -1269,7 +1269,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:30:10.508Z"
+      "geocode_last_failed_at": "2026-11-22T00:58:40.470Z"
     },
     {
       "id": "dejeng:新北五股",
@@ -1289,7 +1289,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:30:42.067Z"
+      "geocode_last_failed_at": "2026-11-22T00:59:11.756Z"
     },
     {
       "id": "dejeng:淡水英專",
@@ -1309,7 +1309,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T00:31:13.856Z"
+      "geocode_last_failed_at": "2026-11-22T00:59:43.568Z"
     },
     {
       "id": "dejeng:宜蘭中山",
@@ -1329,7 +1329,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=yilan",
-      "geocode_last_failed_at": "2026-11-15T00:31:45.546Z"
+      "geocode_last_failed_at": "2026-11-22T01:00:14.888Z"
     },
     {
       "id": "dejeng:礁溪中山",
@@ -1349,7 +1349,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=yilan",
-      "geocode_last_failed_at": "2026-11-15T00:32:17.126Z"
+      "geocode_last_failed_at": "2026-11-22T01:00:46.586Z"
     },
     {
       "id": "dejeng:宜蘭羅東",
@@ -1369,7 +1369,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=yilan",
-      "geocode_last_failed_at": "2026-11-15T00:32:48.916Z"
+      "geocode_last_failed_at": "2026-11-22T01:01:18.313Z"
     },
     {
       "id": "dejeng:新竹民生",
@@ -1389,7 +1389,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=hsinchu",
-      "geocode_last_failed_at": "2026-11-15T00:33:20.407Z"
+      "geocode_last_failed_at": "2026-11-22T01:01:50.421Z"
     },
     {
       "id": "dejeng:新竹光復",
@@ -1409,7 +1409,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=hsinchu",
-      "geocode_last_failed_at": "2026-11-15T00:33:52.084Z"
+      "geocode_last_failed_at": "2026-11-22T01:02:22.409Z"
     },
     {
       "id": "dejeng:新竹香山",
@@ -1429,7 +1429,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=hsinchu",
-      "geocode_last_failed_at": "2026-11-15T00:34:23.609Z"
+      "geocode_last_failed_at": "2026-11-22T01:02:54.193Z"
     },
     {
       "id": "dejeng:竹北勝利",
@@ -1449,7 +1449,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=hsinchu",
-      "geocode_last_failed_at": "2026-11-15T00:34:55.449Z"
+      "geocode_last_failed_at": "2026-11-22T01:03:26.012Z"
     },
     {
       "id": "dejeng:竹北博愛",
@@ -1469,7 +1469,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=hsinchu",
-      "geocode_last_failed_at": "2026-11-15T00:35:27.067Z"
+      "geocode_last_failed_at": "2026-11-22T01:03:57.804Z"
     },
     {
       "id": "dejeng:新竹湖口",
@@ -1489,7 +1489,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=hsinchu",
-      "geocode_last_failed_at": "2026-11-15T00:35:58.617Z"
+      "geocode_last_failed_at": "2026-11-22T01:04:29.116Z"
     },
     {
       "id": "dejeng:新竹新豐",
@@ -1509,7 +1509,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=hsinchu",
-      "geocode_last_failed_at": "2026-11-15T00:36:29.976Z"
+      "geocode_last_failed_at": "2026-11-22T01:05:00.610Z"
     },
     {
       "id": "dejeng:新竹寶山",
@@ -1529,7 +1529,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=hsinchu",
-      "geocode_last_failed_at": "2026-11-15T00:37:01.627Z"
+      "geocode_last_failed_at": "2026-11-22T01:05:32.308Z"
     },
     {
       "id": "dejeng:新竹竹東",
@@ -1549,7 +1549,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=hsinchu",
-      "geocode_last_failed_at": "2026-11-15T00:37:33.266Z"
+      "geocode_last_failed_at": "2026-11-22T01:06:03.943Z"
     },
     {
       "id": "dejeng:中壢中原",
@@ -1569,7 +1569,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:38:04.697Z"
+      "geocode_last_failed_at": "2026-11-22T01:06:36.041Z"
     },
     {
       "id": "dejeng:內壢忠孝",
@@ -1589,7 +1589,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:38:36.274Z"
+      "geocode_last_failed_at": "2026-11-22T01:07:08.138Z"
     },
     {
       "id": "dejeng:桃園青埔",
@@ -1609,7 +1609,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:39:07.887Z"
+      "geocode_last_failed_at": "2026-11-22T01:07:40.165Z"
     },
     {
       "id": "dejeng:中壢新生",
@@ -1629,7 +1629,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:39:39.501Z"
+      "geocode_last_failed_at": "2026-11-22T01:08:12.010Z"
     },
     {
       "id": "dejeng:中壢龍岡",
@@ -1649,7 +1649,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:40:11.198Z"
+      "geocode_last_failed_at": "2026-11-22T01:08:43.451Z"
     },
     {
       "id": "dejeng:桃園平鎮",
@@ -1669,7 +1669,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:40:42.823Z"
+      "geocode_last_failed_at": "2026-11-22T01:09:15.497Z"
     },
     {
       "id": "dejeng:桃園龍潭",
@@ -1689,7 +1689,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:41:14.471Z"
+      "geocode_last_failed_at": "2026-11-22T01:09:47.498Z"
     },
     {
       "id": "dejeng:楊梅大成",
@@ -1709,7 +1709,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:41:46.095Z"
+      "geocode_last_failed_at": "2026-11-22T01:10:18.956Z"
     },
     {
       "id": "dejeng:桃園新屋",
@@ -1729,7 +1729,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:42:17.816Z"
+      "geocode_last_failed_at": "2026-11-22T01:10:51.006Z"
     },
     {
       "id": "dejeng:桃園觀音",
@@ -1749,7 +1749,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:42:49.900Z"
+      "geocode_last_failed_at": "2026-11-22T01:11:22.738Z"
     },
     {
       "id": "dejeng:桃園龍安",
@@ -1769,7 +1769,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:43:21.636Z"
+      "geocode_last_failed_at": "2026-11-22T01:11:54.529Z"
     },
     {
       "id": "dejeng:桃園中興",
@@ -1789,7 +1789,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:43:53.327Z"
+      "geocode_last_failed_at": "2026-11-22T01:12:25.808Z"
     },
     {
       "id": "dejeng:林口長庚",
@@ -1809,7 +1809,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:44:24.978Z"
+      "geocode_last_failed_at": "2026-11-22T01:12:57.521Z"
     },
     {
       "id": "dejeng:八德桃鶯",
@@ -1829,7 +1829,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:44:56.831Z"
+      "geocode_last_failed_at": "2026-11-22T01:13:29.269Z"
     },
     {
       "id": "dejeng:八德廣福",
@@ -1849,7 +1849,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:45:28.485Z"
+      "geocode_last_failed_at": "2026-11-22T01:14:00.624Z"
     },
     {
       "id": "dejeng:桃園大溪",
@@ -1869,7 +1869,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:46:00.197Z"
+      "geocode_last_failed_at": "2026-11-22T01:14:32.427Z"
     },
     {
       "id": "dejeng:桃園大園",
@@ -1889,7 +1889,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:46:32.237Z"
+      "geocode_last_failed_at": "2026-11-22T01:15:04.436Z"
     },
     {
       "id": "dejeng:桃園大竹",
@@ -1909,7 +1909,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:47:03.913Z"
+      "geocode_last_failed_at": "2026-11-22T01:15:35.829Z"
     },
     {
       "id": "dejeng:桃園南崁",
@@ -1929,7 +1929,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T00:47:35.372Z"
+      "geocode_last_failed_at": "2026-11-22T01:16:07.543Z"
     },
     {
       "id": "dejeng:竹南博愛",
@@ -1949,7 +1949,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=miaoli",
-      "geocode_last_failed_at": "2026-11-15T00:48:06.971Z"
+      "geocode_last_failed_at": "2026-11-22T01:16:39.296Z"
     },
     {
       "id": "dejeng:頭份建國",
@@ -1969,7 +1969,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=miaoli",
-      "geocode_last_failed_at": "2026-11-15T00:48:39.349Z"
+      "geocode_last_failed_at": "2026-11-22T01:17:10.989Z"
     },
     {
       "id": "dejeng:苗栗苑裡",
@@ -1989,7 +1989,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=miaoli",
-      "geocode_last_failed_at": "2026-11-15T00:49:11.336Z"
+      "geocode_last_failed_at": "2026-11-22T01:17:42.656Z"
     },
     {
       "id": "dejeng:苗栗府前",
@@ -2009,7 +2009,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=miaoli",
-      "geocode_last_failed_at": "2026-11-15T00:49:43.406Z"
+      "geocode_last_failed_at": "2026-11-22T01:18:14.364Z"
     },
     {
       "id": "dejeng:苗栗公館",
@@ -2029,7 +2029,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=miaoli",
-      "geocode_last_failed_at": "2026-11-15T00:50:15.334Z"
+      "geocode_last_failed_at": "2026-11-22T01:18:46.022Z"
     },
     {
       "id": "dejeng:台中復興",
@@ -2049,7 +2049,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:50:47.333Z"
+      "geocode_last_failed_at": "2026-11-22T01:19:17.287Z"
     },
     {
       "id": "dejeng:台中工學",
@@ -2069,7 +2069,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:51:18.979Z"
+      "geocode_last_failed_at": "2026-11-22T01:19:48.910Z"
     },
     {
       "id": "dejeng:勤美誠品(直營)",
@@ -2089,7 +2089,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:51:50.449Z"
+      "geocode_last_failed_at": "2026-11-22T01:20:20.548Z"
     },
     {
       "id": "dejeng:台中美村(直營)",
@@ -2109,7 +2109,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:52:22.374Z"
+      "geocode_last_failed_at": "2026-11-22T01:20:52.146Z"
     },
     {
       "id": "dejeng:台中中友(直營)",
@@ -2129,7 +2129,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:52:54.394Z"
+      "geocode_last_failed_at": "2026-11-22T01:21:24.250Z"
     },
     {
       "id": "dejeng:台中一中",
@@ -2149,7 +2149,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:53:26.329Z"
+      "geocode_last_failed_at": "2026-11-22T01:21:56.318Z"
     },
     {
       "id": "dejeng:台中學士",
@@ -2169,7 +2169,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:53:58.622Z"
+      "geocode_last_failed_at": "2026-11-22T01:22:28.338Z"
     },
     {
       "id": "dejeng:台中北平",
@@ -2189,7 +2189,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:54:30.267Z"
+      "geocode_last_failed_at": "2026-11-22T01:23:00.401Z"
     },
     {
       "id": "dejeng:台中昌平",
@@ -2209,7 +2209,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:55:02.234Z"
+      "geocode_last_failed_at": "2026-11-22T01:23:31.781Z"
     },
     {
       "id": "dejeng:台中東山",
@@ -2229,7 +2229,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:55:33.796Z"
+      "geocode_last_failed_at": "2026-11-22T01:24:03.486Z"
     },
     {
       "id": "dejeng:新光台中(直營)",
@@ -2249,7 +2249,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:56:05.514Z"
+      "geocode_last_failed_at": "2026-11-22T01:24:35.230Z"
     },
     {
       "id": "dejeng:台中水湳",
@@ -2269,7 +2269,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:56:37.784Z"
+      "geocode_last_failed_at": "2026-11-22T01:25:06.623Z"
     },
     {
       "id": "dejeng:台中中科",
@@ -2289,7 +2289,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:57:10.081Z"
+      "geocode_last_failed_at": "2026-11-22T01:25:38.349Z"
     },
     {
       "id": "dejeng:台中福星",
@@ -2309,7 +2309,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:57:41.874Z"
+      "geocode_last_failed_at": "2026-11-22T01:26:09.977Z"
     },
     {
       "id": "dejeng:台中嶺東",
@@ -2329,7 +2329,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:58:13.538Z"
+      "geocode_last_failed_at": "2026-11-22T01:26:41.351Z"
     },
     {
       "id": "dejeng:台中黎明",
@@ -2349,7 +2349,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:58:45.286Z"
+      "geocode_last_failed_at": "2026-11-22T01:27:12.991Z"
     },
     {
       "id": "dejeng:台中太平",
@@ -2369,7 +2369,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:59:17.187Z"
+      "geocode_last_failed_at": "2026-11-22T01:27:44.572Z"
     },
     {
       "id": "dejeng:太平樹孝",
@@ -2389,7 +2389,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T00:59:48.990Z"
+      "geocode_last_failed_at": "2026-11-22T01:28:15.838Z"
     },
     {
       "id": "dejeng:大里中興",
@@ -2409,7 +2409,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:00:20.602Z"
+      "geocode_last_failed_at": "2026-11-22T01:28:47.874Z"
     },
     {
       "id": "dejeng:大里成功",
@@ -2429,7 +2429,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:00:52.719Z"
+      "geocode_last_failed_at": "2026-11-22T01:29:19.959Z"
     },
     {
       "id": "dejeng:台中霧峰",
@@ -2449,7 +2449,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:01:25.045Z"
+      "geocode_last_failed_at": "2026-11-22T01:29:51.719Z"
     },
     {
       "id": "dejeng:烏日中山",
@@ -2469,7 +2469,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:01:57.054Z"
+      "geocode_last_failed_at": "2026-11-22T01:30:23.413Z"
     },
     {
       "id": "dejeng:高雄大寮",
@@ -2489,7 +2489,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:02:28.915Z"
+      "geocode_last_failed_at": "2026-11-22T01:30:54.972Z"
     },
     {
       "id": "dejeng:豐原廟東",
@@ -2509,7 +2509,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:03:01.023Z"
+      "geocode_last_failed_at": "2026-11-22T01:31:27.299Z"
     },
     {
       "id": "dejeng:豐原南陽",
@@ -2529,7 +2529,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:03:32.859Z"
+      "geocode_last_failed_at": "2026-11-22T01:31:59.344Z"
     },
     {
       "id": "dejeng:台中后里",
@@ -2549,7 +2549,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:04:04.433Z"
+      "geocode_last_failed_at": "2026-11-22T01:32:31.387Z"
     },
     {
       "id": "dejeng:台中東勢",
@@ -2569,7 +2569,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:04:36.337Z"
+      "geocode_last_failed_at": "2026-11-22T01:33:03.039Z"
     },
     {
       "id": "dejeng:台中潭子",
@@ -2589,7 +2589,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:05:07.976Z"
+      "geocode_last_failed_at": "2026-11-22T01:33:35.090Z"
     },
     {
       "id": "dejeng:大雅學府",
@@ -2609,7 +2609,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:05:39.657Z"
+      "geocode_last_failed_at": "2026-11-22T01:34:06.943Z"
     },
     {
       "id": "dejeng:台中神岡",
@@ -2629,7 +2629,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:06:11.147Z"
+      "geocode_last_failed_at": "2026-11-22T01:34:39.060Z"
     },
     {
       "id": "dejeng:台中大肚",
@@ -2649,7 +2649,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:06:43.103Z"
+      "geocode_last_failed_at": "2026-11-22T01:35:10.859Z"
     },
     {
       "id": "dejeng:台中沙鹿",
@@ -2669,7 +2669,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:07:14.742Z"
+      "geocode_last_failed_at": "2026-11-22T01:35:42.186Z"
     },
     {
       "id": "dejeng:台中東海",
@@ -2689,7 +2689,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:07:46.306Z"
+      "geocode_last_failed_at": "2026-11-22T01:36:13.871Z"
     },
     {
       "id": "dejeng:台中梧棲",
@@ -2709,7 +2709,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:08:18.330Z"
+      "geocode_last_failed_at": "2026-11-22T01:36:45.878Z"
     },
     {
       "id": "dejeng:梧棲文昌",
@@ -2729,7 +2729,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:08:49.756Z"
+      "geocode_last_failed_at": "2026-11-22T01:37:17.542Z"
     },
     {
       "id": "dejeng:台中清水",
@@ -2749,7 +2749,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:09:21.441Z"
+      "geocode_last_failed_at": "2026-11-22T01:37:49.272Z"
     },
     {
       "id": "dejeng:台中大甲",
@@ -2769,7 +2769,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taichung",
-      "geocode_last_failed_at": "2026-11-15T01:09:53.229Z"
+      "geocode_last_failed_at": "2026-11-22T01:38:21.408Z"
     },
     {
       "id": "dejeng:彰化大埔",
@@ -2789,7 +2789,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=changhua",
-      "geocode_last_failed_at": "2026-11-15T01:10:25.240Z"
+      "geocode_last_failed_at": "2026-11-22T01:38:53.020Z"
     },
     {
       "id": "dejeng:彰化民族",
@@ -2809,7 +2809,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=changhua",
-      "geocode_last_failed_at": "2026-11-15T01:10:57.432Z"
+      "geocode_last_failed_at": "2026-11-22T01:39:24.434Z"
     },
     {
       "id": "dejeng:彰化秀水",
@@ -2829,7 +2829,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=changhua",
-      "geocode_last_failed_at": "2026-11-15T01:11:29.103Z"
+      "geocode_last_failed_at": "2026-11-22T01:39:56.106Z"
     },
     {
       "id": "dejeng:鹿港中山",
@@ -2849,7 +2849,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=changhua",
-      "geocode_last_failed_at": "2026-11-15T01:12:00.855Z"
+      "geocode_last_failed_at": "2026-11-22T01:40:27.887Z"
     },
     {
       "id": "dejeng:彰化和美",
@@ -2869,7 +2869,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=changhua",
-      "geocode_last_failed_at": "2026-11-15T01:12:33.093Z"
+      "geocode_last_failed_at": "2026-11-22T01:40:59.248Z"
     },
     {
       "id": "dejeng:彰化伸港",
@@ -2889,7 +2889,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=changhua",
-      "geocode_last_failed_at": "2026-11-15T01:13:04.892Z"
+      "geocode_last_failed_at": "2026-11-22T01:41:30.978Z"
     },
     {
       "id": "dejeng:員林中正",
@@ -2909,7 +2909,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=changhua",
-      "geocode_last_failed_at": "2026-11-15T01:13:36.435Z"
+      "geocode_last_failed_at": "2026-11-22T01:42:02.620Z"
     },
     {
       "id": "dejeng:彰化社頭",
@@ -2929,7 +2929,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=changhua",
-      "geocode_last_failed_at": "2026-11-15T01:14:08.045Z"
+      "geocode_last_failed_at": "2026-11-22T01:42:34.646Z"
     },
     {
       "id": "dejeng:彰化永靖",
@@ -2949,7 +2949,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=changhua",
-      "geocode_last_failed_at": "2026-11-15T01:14:40.068Z"
+      "geocode_last_failed_at": "2026-11-22T01:43:06.312Z"
     },
     {
       "id": "dejeng:彰化溪湖",
@@ -2969,7 +2969,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=changhua",
-      "geocode_last_failed_at": "2026-11-15T01:15:11.737Z"
+      "geocode_last_failed_at": "2026-11-22T01:43:37.664Z"
     },
     {
       "id": "dejeng:彰化大村",
@@ -2989,7 +2989,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=changhua",
-      "geocode_last_failed_at": "2026-11-15T01:15:43.152Z"
+      "geocode_last_failed_at": "2026-11-22T01:44:08.905Z"
     },
     {
       "id": "dejeng:北斗中華",
@@ -3009,7 +3009,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=changhua",
-      "geocode_last_failed_at": "2026-11-15T01:16:14.804Z"
+      "geocode_last_failed_at": "2026-11-22T01:44:40.689Z"
     },
     {
       "id": "dejeng:彰化二林",
@@ -3029,7 +3029,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=changhua",
-      "geocode_last_failed_at": "2026-11-15T01:16:46.700Z"
+      "geocode_last_failed_at": "2026-11-22T01:45:12.794Z"
     },
     {
       "id": "dejeng:南投民族",
@@ -3049,7 +3049,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=nantou",
-      "geocode_last_failed_at": "2026-11-15T01:17:19.043Z"
+      "geocode_last_failed_at": "2026-11-22T01:45:44.593Z"
     },
     {
       "id": "dejeng:南投草屯",
@@ -3069,7 +3069,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=nantou",
-      "geocode_last_failed_at": "2026-11-15T01:17:51.320Z"
+      "geocode_last_failed_at": "2026-11-22T01:46:16.298Z"
     },
     {
       "id": "dejeng:埔里中正",
@@ -3089,7 +3089,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=nantou",
-      "geocode_last_failed_at": "2026-11-15T01:18:22.899Z"
+      "geocode_last_failed_at": "2026-11-22T01:46:48.024Z"
     },
     {
       "id": "dejeng:南投水里",
@@ -3109,7 +3109,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=nantou",
-      "geocode_last_failed_at": "2026-11-15T01:18:54.511Z"
+      "geocode_last_failed_at": "2026-11-22T01:47:19.981Z"
     },
     {
       "id": "dejeng:嘉義民族",
@@ -3129,7 +3129,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=chiayi",
-      "geocode_last_failed_at": "2026-11-15T01:19:26.087Z"
+      "geocode_last_failed_at": "2026-11-22T01:47:51.727Z"
     },
     {
       "id": "dejeng:嘉義太保",
@@ -3149,7 +3149,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=chiayi",
-      "geocode_last_failed_at": "2026-11-15T01:19:58.446Z"
+      "geocode_last_failed_at": "2026-11-22T01:48:23.338Z"
     },
     {
       "id": "dejeng:嘉義朴子",
@@ -3169,7 +3169,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=chiayi",
-      "geocode_last_failed_at": "2026-11-15T01:20:30.363Z"
+      "geocode_last_failed_at": "2026-11-22T01:48:55.048Z"
     },
     {
       "id": "dejeng:嘉義民雄",
@@ -3189,7 +3189,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=chiayi",
-      "geocode_last_failed_at": "2026-11-15T01:21:02.647Z"
+      "geocode_last_failed_at": "2026-11-22T01:49:26.426Z"
     },
     {
       "id": "dejeng:嘉義大林",
@@ -3209,7 +3209,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=chiayi",
-      "geocode_last_failed_at": "2026-11-15T01:21:34.640Z"
+      "geocode_last_failed_at": "2026-11-22T01:49:58.148Z"
     },
     {
       "id": "dejeng:雲林斗南",
@@ -3229,7 +3229,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=yunlin",
-      "geocode_last_failed_at": "2026-11-15T01:22:07.005Z"
+      "geocode_last_failed_at": "2026-11-22T01:50:30.177Z"
     },
     {
       "id": "dejeng:虎尾中正",
@@ -3249,7 +3249,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=yunlin",
-      "geocode_last_failed_at": "2026-11-15T01:22:38.971Z"
+      "geocode_last_failed_at": "2026-11-22T01:51:02.220Z"
     },
     {
       "id": "dejeng:斗六中山",
@@ -3269,7 +3269,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=yunlin",
-      "geocode_last_failed_at": "2026-11-15T01:23:10.974Z"
+      "geocode_last_failed_at": "2026-11-22T01:51:34.036Z"
     },
     {
       "id": "dejeng:西螺中山",
@@ -3289,7 +3289,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=yunlin",
-      "geocode_last_failed_at": "2026-11-15T01:23:43.078Z"
+      "geocode_last_failed_at": "2026-11-22T01:52:06.251Z"
     },
     {
       "id": "dejeng:北港大同",
@@ -3309,7 +3309,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=yunlin",
-      "geocode_last_failed_at": "2026-11-15T01:24:15.176Z"
+      "geocode_last_failed_at": "2026-11-22T01:52:37.899Z"
     },
     {
       "id": "dejeng:台南美術館",
@@ -3329,7 +3329,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:24:46.725Z"
+      "geocode_last_failed_at": "2026-11-22T01:53:09.291Z"
     },
     {
       "id": "dejeng:台南東門",
@@ -3349,7 +3349,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:25:19.031Z"
+      "geocode_last_failed_at": "2026-11-22T01:53:40.508Z"
     },
     {
       "id": "dejeng:台南金華",
@@ -3369,7 +3369,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:25:50.635Z"
+      "geocode_last_failed_at": "2026-11-22T01:54:12.590Z"
     },
     {
       "id": "dejeng:台南公園",
@@ -3389,7 +3389,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:26:22.699Z"
+      "geocode_last_failed_at": "2026-11-22T01:54:44.283Z"
     },
     {
       "id": "dejeng:台南安平",
@@ -3409,7 +3409,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:26:54.631Z"
+      "geocode_last_failed_at": "2026-11-22T01:55:15.976Z"
     },
     {
       "id": "dejeng:台南海佃",
@@ -3429,7 +3429,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:27:26.262Z"
+      "geocode_last_failed_at": "2026-11-22T01:55:47.658Z"
     },
     {
       "id": "dejeng:台南大灣",
@@ -3449,7 +3449,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:27:58.295Z"
+      "geocode_last_failed_at": "2026-11-22T01:56:19.236Z"
     },
     {
       "id": "dejeng:永康中正",
@@ -3469,7 +3469,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:28:30.336Z"
+      "geocode_last_failed_at": "2026-11-22T01:56:50.835Z"
     },
     {
       "id": "dejeng:永康中華",
@@ -3489,7 +3489,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:29:02.832Z"
+      "geocode_last_failed_at": "2026-11-22T01:57:22.874Z"
     },
     {
       "id": "dejeng:台南歸仁",
@@ -3509,7 +3509,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:29:34.876Z"
+      "geocode_last_failed_at": "2026-11-22T01:57:54.665Z"
     },
     {
       "id": "dejeng:仁德中清",
@@ -3529,7 +3529,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:30:06.629Z"
+      "geocode_last_failed_at": "2026-11-22T01:58:25.969Z"
     },
     {
       "id": "dejeng:麻豆中山",
@@ -3549,7 +3549,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:30:38.524Z"
+      "geocode_last_failed_at": "2026-11-22T01:58:57.456Z"
     },
     {
       "id": "dejeng:台南佳里",
@@ -3569,7 +3569,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:31:10.239Z"
+      "geocode_last_failed_at": "2026-11-22T01:59:29.603Z"
     },
     {
       "id": "dejeng:台南新營",
@@ -3589,7 +3589,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:31:42.803Z"
+      "geocode_last_failed_at": "2026-11-22T02:00:01.503Z"
     },
     {
       "id": "dejeng:台南善化",
@@ -3609,7 +3609,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:32:14.542Z"
+      "geocode_last_failed_at": "2026-11-22T02:00:33.181Z"
     },
     {
       "id": "dejeng:台南新市",
@@ -3629,7 +3629,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=tainan",
-      "geocode_last_failed_at": "2026-11-15T01:32:46.172Z"
+      "geocode_last_failed_at": "2026-11-22T02:01:04.958Z"
     },
     {
       "id": "dejeng:高雄六合",
@@ -3649,7 +3649,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:33:17.677Z"
+      "geocode_last_failed_at": "2026-11-22T02:01:36.960Z"
     },
     {
       "id": "dejeng:高雄文橫",
@@ -3669,7 +3669,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:33:49.493Z"
+      "geocode_last_failed_at": "2026-11-22T02:02:08.647Z"
     },
     {
       "id": "dejeng:高雄自強",
@@ -3689,7 +3689,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:34:21.157Z"
+      "geocode_last_failed_at": "2026-11-22T02:02:40.398Z"
     },
     {
       "id": "dejeng:高雄文化",
@@ -3709,7 +3709,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:34:52.799Z"
+      "geocode_last_failed_at": "2026-11-22T02:03:12.021Z"
     },
     {
       "id": "dejeng:高雄武廟",
@@ -3729,7 +3729,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:35:24.628Z"
+      "geocode_last_failed_at": "2026-11-22T02:03:43.357Z"
     },
     {
       "id": "dejeng:高雄鹽埕",
@@ -3749,7 +3749,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:35:57.000Z"
+      "geocode_last_failed_at": "2026-11-22T02:04:14.693Z"
     },
     {
       "id": "dejeng:高雄美術館",
@@ -3769,7 +3769,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:36:29.051Z"
+      "geocode_last_failed_at": "2026-11-22T02:04:46.354Z"
     },
     {
       "id": "dejeng:高雄瑞隆",
@@ -3789,7 +3789,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:37:01.018Z"
+      "geocode_last_failed_at": "2026-11-22T02:05:18.027Z"
     },
     {
       "id": "dejeng:高雄大昌",
@@ -3809,7 +3809,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:37:32.646Z"
+      "geocode_last_failed_at": "2026-11-22T02:05:49.296Z"
     },
     {
       "id": "dejeng:高雄十全",
@@ -3829,7 +3829,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:38:04.803Z"
+      "geocode_last_failed_at": "2026-11-22T02:06:20.909Z"
     },
     {
       "id": "dejeng:楠梓德賢",
@@ -3849,7 +3849,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:38:36.476Z"
+      "geocode_last_failed_at": "2026-11-22T02:06:52.575Z"
     },
     {
       "id": "dejeng:高雄小港",
@@ -3869,7 +3869,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:39:07.904Z"
+      "geocode_last_failed_at": "2026-11-22T02:07:24.357Z"
     },
     {
       "id": "dejeng:左營左大",
@@ -3889,7 +3889,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:39:39.377Z"
+      "geocode_last_failed_at": "2026-11-22T02:07:55.786Z"
     },
     {
       "id": "dejeng:左營裕誠",
@@ -3909,7 +3909,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:40:11.157Z"
+      "geocode_last_failed_at": "2026-11-22T02:08:27.653Z"
     },
     {
       "id": "dejeng:高雄仁武",
@@ -3929,7 +3929,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:40:42.963Z"
+      "geocode_last_failed_at": "2026-11-22T02:08:59.824Z"
     },
     {
       "id": "dejeng:高雄大社",
@@ -3949,7 +3949,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:41:14.874Z"
+      "geocode_last_failed_at": "2026-11-22T02:09:31.676Z"
     },
     {
       "id": "dejeng:高雄岡山",
@@ -3969,7 +3969,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:41:46.555Z"
+      "geocode_last_failed_at": "2026-11-22T02:10:03.442Z"
     },
     {
       "id": "dejeng:高雄路竹",
@@ -3989,7 +3989,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:42:18.824Z"
+      "geocode_last_failed_at": "2026-11-22T02:10:35.093Z"
     },
     {
       "id": "dejeng:鳳山中山",
@@ -4009,7 +4009,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:42:50.877Z"
+      "geocode_last_failed_at": "2026-11-22T02:11:06.751Z"
     },
     {
       "id": "dejeng:高雄五甲",
@@ -4029,7 +4029,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:43:22.516Z"
+      "geocode_last_failed_at": "2026-11-22T02:11:38.795Z"
     },
     {
       "id": "dejeng:鳳山青年",
@@ -4049,7 +4049,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:43:54.127Z"
+      "geocode_last_failed_at": "2026-11-22T02:12:10.458Z"
     },
     {
       "id": "dejeng:高雄林園",
@@ -4069,7 +4069,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=kaohsiung",
-      "geocode_last_failed_at": "2026-11-15T01:44:26.224Z"
+      "geocode_last_failed_at": "2026-11-22T02:12:42.162Z"
     },
     {
       "id": "dejeng:澎湖馬公",
@@ -4089,7 +4089,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=penghu",
-      "geocode_last_failed_at": "2026-11-15T01:44:58.314Z"
+      "geocode_last_failed_at": "2026-11-22T02:13:13.583Z"
     },
     {
       "id": "dejeng:金門金湖",
@@ -4109,7 +4109,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei-taiwan",
-      "geocode_last_failed_at": "2026-11-15T01:45:29.887Z"
+      "geocode_last_failed_at": "2026-11-22T02:13:45.348Z"
     },
     {
       "id": "dejeng:金門金城",
@@ -4129,7 +4129,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taipei-taiwan",
-      "geocode_last_failed_at": "2026-11-15T01:46:01.583Z"
+      "geocode_last_failed_at": "2026-11-22T02:14:17.026Z"
     },
     {
       "id": "dejeng:屏東民生",
@@ -4149,7 +4149,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=pingtung",
-      "geocode_last_failed_at": "2026-11-15T01:46:33.443Z"
+      "geocode_last_failed_at": "2026-11-22T02:14:49.033Z"
     },
     {
       "id": "dejeng:屏東廣東",
@@ -4169,7 +4169,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=pingtung",
-      "geocode_last_failed_at": "2026-11-15T01:47:05.342Z"
+      "geocode_last_failed_at": "2026-11-22T02:15:20.340Z"
     },
     {
       "id": "dejeng:東港中正",
@@ -4189,7 +4189,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=pingtung",
-      "geocode_last_failed_at": "2026-11-15T01:47:37.123Z"
+      "geocode_last_failed_at": "2026-11-22T02:15:51.902Z"
     },
     {
       "id": "dejeng:屏東琉球",
@@ -4209,7 +4209,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=pingtung",
-      "geocode_last_failed_at": "2026-11-15T01:48:09.384Z"
+      "geocode_last_failed_at": "2026-11-22T02:16:24.024Z"
     },
     {
       "id": "dejeng:恆春恒南",
@@ -4229,7 +4229,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=pingtung",
-      "geocode_last_failed_at": "2026-11-15T01:48:41.352Z"
+      "geocode_last_failed_at": "2026-11-22T02:16:55.659Z"
     },
     {
       "id": "dejeng:台東傳廣",
@@ -4249,7 +4249,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taitung",
-      "geocode_last_failed_at": "2026-11-15T01:49:13.044Z"
+      "geocode_last_failed_at": "2026-11-22T02:17:27.639Z"
     },
     {
       "id": "dejeng:花蓮中山",
@@ -4269,7 +4269,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=hualien",
-      "geocode_last_failed_at": "2026-11-15T01:49:44.665Z"
+      "geocode_last_failed_at": "2026-11-22T02:17:58.889Z"
     },
     {
       "id": "dejeng:桃園中正",
@@ -4289,7 +4289,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=taoyuan",
-      "geocode_last_failed_at": "2026-11-15T01:50:16.689Z"
+      "geocode_last_failed_at": "2026-11-22T02:18:30.370Z"
     },
     {
       "id": "dejeng:淡水民生",
@@ -4309,7 +4309,7 @@
       "geocode_display_name": null,
       "source": "dejeng_official_dom",
       "source_url": "https://dejeng.com/stores/?country=taiwan&dist=new-taipei",
-      "geocode_last_failed_at": "2026-11-15T01:50:49.029Z"
+      "geocode_last_failed_at": "2026-11-22T02:19:02.031Z"
     }
   ]
 }
